@@ -1,3 +1,34 @@
+# React + Tailwind Starter Template
+
+This project is a React template with Tailwind CSS fully configured.
+
+## Features
+
+- ⚡️ React 18 + Vite for fast development
+- 🎨 Tailwind CSS utility-first styling
+- 🏗️ Prebuilt responsive layout in `src/App.tsx`
+- 📝 Ready for customization for any project (landing page, dashboard, wedding site, etc)
+
+## Getting Started
+
+1. Install dependencies:
+  ```sh
+  npm install
+  ```
+2. Start the development server:
+  ```sh
+  npm run dev
+  ```
+
+## Tailwind CSS
+
+Tailwind is already set up in `src/index.css` and configured via `tailwind.config.js`.
+
+You can use Tailwind utility classes directly in your React components.
+
+---
+
+Feel free to modify the template for your needs!
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
